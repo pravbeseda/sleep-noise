@@ -1,7 +1,7 @@
 [versions]
 agp = "9.5.3"
 coreSplashscreen = "1.2.0"
-firebaseBom = "35.2.0"
+firebaseBom = "35.3.0"
 kotlin = "2.5.0"
 coreKtx = "1.19.1"
 junit = "4.13.2"
